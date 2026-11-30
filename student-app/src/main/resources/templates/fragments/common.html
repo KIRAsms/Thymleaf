@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<body>
+
+    <header th:fragment="header" class="app-header">
+        <img th:src="@{/images/logo.svg}" alt="Logo Student-App" width="48" height="48">
+        <span class="app-name">Student-App</span>
+    </header>
+
+    <nav th:fragment="menu" class="app-menu">
+        <a th:href="@{/}">Accueil</a>
+        <a th:href="@{/students}">Étudiants</a>
+        <a th:href="@{/students/new}">Ajouter un étudiant</a>
+    </nav>
+
+    <footer th:fragment="footer" class="app-footer">
+        <p>Student-App : TP Spring MVC et Thymeleaf</p>
+    </footer>
+
+</body>
+</html>

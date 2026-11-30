@@ -1,0 +1,48 @@
+/* Student-App : feuille de style fournie (aucune modification nécessaire) */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 16px 24px;
+    color: #222222;
+}
+
+a { color: #1a5fb4; }
+
+/* Tableau des étudiants */
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #cccccc; padding: 6px 10px; text-align: left; }
+th { background: #eef1f5; }
+.empty { font-style: italic; color: #666666; }
+
+/* Badges de filière (exercice 2) */
+.filiere-info, .filiere-autre { padding: 2px 8px; border-radius: 10px; }
+.filiere-info { background: #dbe8fb; color: #0b3d91; }
+.filiere-autre { background: #eeeeee; color: #444444; }
+
+/* Formulaire (exercices 3 et 4) */
+.form-row { margin-bottom: 12px; }
+.form-row label { display: block; font-weight: bold; margin-bottom: 4px; }
+.form-row input { width: 320px; padding: 6px; }
+.error { display: block; color: #b00020; font-size: 0.9em; margin-top: 4px; }
+
+/* Bouton de suppression (exercice 6) */
+.inline-form { display: inline; margin-left: 8px; }
+.btn-danger {
+    background: #b00020; color: #ffffff;
+    border: none; padding: 4px 10px; cursor: pointer;
+}
+
+/* Fragments communs (exercice 7) */
+.app-header {
+    display: flex; align-items: center; gap: 12px;
+    padding: 12px 0; border-bottom: 2px solid #1a5fb4;
+}
+.app-name { font-size: 1.3em; font-weight: bold; }
+.app-menu { padding: 8px 0; }
+.app-menu a { margin-right: 16px; }
+.app-footer {
+    margin-top: 32px; padding-top: 8px; border-top: 1px solid #cccccc;
+    color: #666666; font-size: 0.85em;
+}
